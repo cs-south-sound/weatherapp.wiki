@@ -1,0 +1,1 @@
+At some point in the future their should be a 'docs' directory created in the repository that has a portable 'notes.md' file.  Currently the document is top level at [Notes.md](https://github.com/Tacoma-JS/weatherapp/blob/master/Notes.md) which contains weather related links.

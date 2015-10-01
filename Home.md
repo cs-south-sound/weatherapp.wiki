@@ -2,4 +2,4 @@
 * __[Introduction](https://github.com/Tacoma-JS/weatherapp/wiki/Introduction)__
 * __[API](https://github.com/Tacoma-JS/weatherapp/wiki/API)__
 * __[FAQ](https://github.com/Tacoma-JS/weatherapp/wiki/FAQ)__
-* __[Reference](Link to reference)__
+* __[Reference](https://github.com/Tacoma-JS/weatherapp/wiki/Reference)__

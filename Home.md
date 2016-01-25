@@ -3,3 +3,4 @@
 * __[API](https://github.com/Tacoma-JS/weatherapp/wiki/API)__
 * __[FAQ](https://github.com/Tacoma-JS/weatherapp/wiki/FAQ)__
 * __[Reference](https://github.com/Tacoma-JS/weatherapp/wiki/Reference)__
+* __[Developer Guidelines](https://github.com/Tacoma-JS/weatherapp/wiki/Developer-Guidelines)__

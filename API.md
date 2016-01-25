@@ -3,7 +3,8 @@ The wrapper object in weatherapp.js is 'wa'.  The object starts out empty and fu
 
 ```javascript
     var wa = {};
-    wa.myFunctionality = {//worthy properties and methods here};
+    wa.myFunctionality = {//worthy properties and methods here
+    };
 ```
 Generic usage:
 
